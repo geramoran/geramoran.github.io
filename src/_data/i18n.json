@@ -76,7 +76,7 @@
     },
     "contact": {
       "title": "¿Hablamos de un rol?",
-      "lede": "Respondo en el día. Español nativo; inglés B1 intermedio certificado por EF SET, con lectura técnica B2.",
+      "lede": "Respondo en el día. Español nativo e Inglés intermedio",
       "siteColumn": "Sitio",
       "profilesColumn": "Perfiles",
       "locationColumn": "Ubicación"
@@ -85,7 +85,7 @@
       "rights": "© 2026 Jose Gerardo Martínez Morán",
       "colophon": "Sitio estático en GitHub Pages · sin analítica ni cookies"
     },
-    "languages": "Español nativo · Inglés B1 intermedio (EF SET), lectura técnica B2",
+    "languages": "Español nativo · Inglés intermedio",
     "notFound": {
       "title": "Página no encontrada",
       "body": "El enlace que seguiste no existe o cambió de lugar.",
@@ -169,7 +169,7 @@
     },
     "contact": {
       "title": "Looking for someone for this?",
-      "lede": "I reply same day. Native Spanish; English at B1 intermediate, EF SET certified, with B2 technical reading.",
+      "lede": "I reply same day. Native Spanish and intermediate English.",
       "siteColumn": "Site",
       "profilesColumn": "Profiles",
       "locationColumn": "Location"
@@ -178,7 +178,7 @@
       "rights": "© 2026 Jose Gerardo Martínez Morán",
       "colophon": "Static site on GitHub Pages · no analytics, no cookies"
     },
-    "languages": "Native Spanish · English B1 intermediate (EF SET), B2 technical reading",
+    "languages": "Native Spanish · Intermediate English",
     "notFound": {
       "title": "Page not found",
       "body": "That link does not exist or has moved.",
