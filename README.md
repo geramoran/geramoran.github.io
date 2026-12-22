@@ -125,6 +125,7 @@ Campos opcionales que puedes agregar:
 | `"ndaNote"` | Nota de que el sistema es del cliente y no hay código ni capturas. |
 | `"externalLinks": false` + `"noLinksNote"` | Quita todos los botones externos y explica por qué. |
 | `"image"` | Captura del proyecto, en la portada y en el caso de estudio: `{ "src": "/assets/shots/<slug>.jpg", "width": 1440, "height": 900, "alt": { "es": "", "en": "" }, "caption": { "es": "", "en": "" } }`. El archivo va en `src/assets/shots/`. Solo para proyectos con sitio público; di en el pie cuándo se tomó. |
+| `"gallery"` | Capturas verticales de pantallas (apps móviles), en el caso de estudio y no en la portada: `[{ "src": "/assets/shots/<slug>-<pantalla>.png", "width": 450, "height": 911, "alt": { "es": "", "en": "" }, "caption": { "es": "", "en": "" } }]`. Se muestran en una cuadrícula bajo «La interfaz». Revisa que no salgan datos de otras personas. |
 
 En los textos de `caseStudy`, lo que escribas entre `` `acentos graves` `` sale como código en línea.
 

@@ -300,6 +300,23 @@ img { max-width: 100%; height: auto; }
 }
 .shot--wide { max-width: none; margin-top: 2.25rem; }
 
+/* Galeria de capturas verticales (pantallas de telefono). Seis por
+   fila en escritorio, dos en pantallas angostas; el pie va en mono. */
+.gallery {
+  list-style: none; margin: 1.25rem 0 0; padding: 0;
+  display: grid; gap: 1.25rem 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(7.25rem, 1fr));
+}
+.phone { margin: 0; }
+.phone img {
+  display: block; width: 100%; height: auto;
+  border: 1px solid var(--rule); background: var(--panel);
+}
+.phone figcaption {
+  font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.5;
+  color: var(--muted); padding-top: 0.5rem;
+}
+
 /* Codigo en linea dentro de los casos de estudio (texto entre `acentos graves`). */
 code {
   font-family: var(--font-mono); font-size: 0.875em;
